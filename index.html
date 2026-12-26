@@ -1,431 +1,385 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Kathir Kaman J | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Kathir Kaman J | AWS Certified DevOps Engineer – Professional</title>
+<meta name="description" content="Kathir Kaman J — AWS Certified DevOps Engineer – Professional based in Chennai, India. Cloud, DevOps, CI/CD automation and modern web development. View projects and download resume."/>
+<link rel="canonical" href="https://kathir9650.github.io/kathir-kaman-portfolio/"/>
+<meta property="og:type" content="profile"/>
+<meta property="og:title" content="Kathir Kaman J | AWS Certified DevOps Engineer – Professional"/>
+<meta property="og:description" content="Cloud, DevOps, CI/CD automation and modern web development. Open to Cloud / DevOps opportunities."/>
+<meta property="og:url" content="https://kathir9650.github.io/kathir-kaman-portfolio/"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="theme-color" content="#7c3aed"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet"/>
 <style>
-:root {
-  --site-primary: #7357f6;
-  --site-on-primary: #ffffff;
-  --site-secondary: #171b2e;
-  --site-on-secondary: #ffffff;
-  --site-background: #0d1020;
-  --site-on-background: #f4f5fb;
-  --site-font-body: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --site-font-heading: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --site-heading-scale: 1;
-  --site-spacing-scale: 1;
-  --site-radius-scale: 1;
-  --site-decoration-opacity: 1;
-  color-scheme: dark;
+:root{
+  --ink:#141a33; --muted:#4b5578; --bg:#f6f8ff; --card:#ffffff; --line:#e3e8fb;
+  --blue:#2563eb; --cyan:#06b6d4; --violet:#7c3aed; --pink:#ec4899; --amber:#f59e0b; --green:#16a34a;
+  --grad:linear-gradient(92deg,var(--blue),var(--violet) 45%,var(--pink) 80%,var(--amber));
+  --radius:20px; --shadow:0 18px 45px rgba(60,70,180,.13);
 }
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--site-background); color: var(--site-on-background); font-family: var(--site-font-body); }
-#app { min-height: 100vh; width: 100%; background-color: var(--site-background); color: var(--site-on-background); border-radius: 0; overflow: hidden; }
-a { color: inherit; text-decoration: none; }
-button { font: inherit; }
-.nav { position: sticky; top: 0; z-index: 20; display: flex; justify-content: space-between; align-items: center; padding: 18px clamp(20px, 6vw, 88px); background: color-mix(in srgb, var(--site-background) 88%, transparent); backdrop-filter: blur(18px); border-bottom: 1px solid rgba(255,255,255,.08); }
-.brand { font-weight: 800; letter-spacing: -.04em; font-size: 1.1rem; }
-.brand span { color: #a99aff; }
-.navlinks { display: flex; gap: 26px; align-items: center; font-size: .9rem; color: #c4c8d8; }
-.navlinks a:hover { color: #fff; }
-.menu { display: none; background: none; color: white; border: 0; font-size: 1.4rem; }
-.hero { position: relative; padding: 105px clamp(20px, 9vw, 140px) 92px; display: grid; grid-template-columns: 1.35fr .65fr; gap: 50px; align-items: center; min-height: 590px; }
-.hero:before { content:""; position:absolute; width:480px; height:480px; border-radius:50%; background: radial-gradient(circle, rgba(115,87,246,.25), transparent 68%); right: 5%; top: 4%; pointer-events:none; opacity:var(--site-decoration-opacity); }
-.eyebrow { color: #b8aaff; font-size: .82rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 750; }
-h1 { font-family: var(--site-font-heading); font-size: clamp(2.8rem, 6.5vw, 5.8rem); line-height: .98; letter-spacing: -.065em; margin: 20px 0; }
-h1 span { color: #a99aff; }
-.lead { color: #b8bed0; font-size: clamp(1rem, 1.5vw, 1.18rem); line-height: 1.8; max-width: 680px; }
-.actions { display:flex; gap:14px; flex-wrap:wrap; margin-top:32px; }
-.btn { display:inline-flex; align-items:center; justify-content:center; padding:13px 20px; border-radius: calc(14px * var(--site-radius-scale)); font-weight:700; font-size:.92rem; transition:.2s; }
-.btn.primary { background:var(--site-primary); color:var(--site-on-primary); box-shadow:0 12px 30px rgba(115,87,246,.25); }
-.btn.primary:hover { transform:translateY(-2px); filter:brightness(1.08); }
-.btn.outline { border:1px solid rgba(255,255,255,.2); color:#f2f2fb; }
-.btn.outline:hover { border-color:#a99aff; }
-.hero-card { position:relative; padding:30px; border:1px solid rgba(255,255,255,.12); background:linear-gradient(145deg, rgba(36,41,68,.92), rgba(20,24,43,.85)); border-radius:calc(28px * var(--site-radius-scale)); box-shadow:0 30px 80px rgba(0,0,0,.28); }
-.avatar { width:112px; height:112px; display:block; object-fit:cover; object-position:center; border-radius:50%; border:3px solid rgba(169,154,255,.75); box-shadow:0 8px 24px rgba(0,0,0,.25); margin-bottom:22px; }
-.hero-card h3 { margin:0 0 8px; font-size:1.2rem; }
-.hero-card p { margin:0; color:#aeb5ca; line-height:1.65; font-size:.92rem; }
-.quickstats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-top:25px; padding-top:22px; border-top:1px solid rgba(255,255,255,.1); }
-.stat strong { display:block; font-size:1.4rem; color:#fff; }
-.stat small { color:#9ea6bf; font-size:.75rem; }
-section { padding:76px clamp(20px, 9vw, 140px); }
-.section-head { margin-bottom:34px; }
-.section-head .eyebrow { margin-bottom:10px; display:block; }
-h2 { font-size:calc(clamp(2rem, 4vw, 3rem) * var(--site-heading-scale)); letter-spacing:-.05em; margin:0; }
-.sub { color:#aeb5ca; line-height:1.7; max-width:650px; margin-top:12px; }
-.about-grid { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
-.panel { background:#151a30; border:1px solid rgba(255,255,255,.08); border-radius:calc(22px * var(--site-radius-scale)); padding:28px; }
-.panel p { color:#b8bed0; line-height:1.8; margin:0; }
-.focus-list { display:grid; gap:14px; }
-.focus-item { display:flex; gap:13px; align-items:flex-start; color:#c3c9d9; line-height:1.5; }
-.dot { width:9px; height:9px; margin-top:7px; border-radius:50%; background:#a99aff; flex:none; }
-.skills { background:#101428; }
-.skill-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
-.skill { padding:19px; border:1px solid rgba(255,255,255,.09); background:#171d35; border-radius:calc(16px * var(--site-radius-scale)); }
-.skill b { display:block; margin-bottom:8px; }
-.skill p { margin:0; color:#aeb5ca; font-size:.86rem; line-height:1.65; }
-.timeline { display:grid; gap:18px; }
-.timeline-card { display:grid; grid-template-columns:180px 1fr; gap:24px; padding:25px; border-left:3px solid #8f7aff; background:#151a30; border-radius:0 calc(18px * var(--site-radius-scale)) calc(18px * var(--site-radius-scale)) 0; }
-.date { color:#a99aff; font-size:.86rem; font-weight:700; }
-.timeline-card h3 { margin:0 0 5px; }
-.muted { color:#9fa8c0; font-size:.9rem; }
-.timeline-card ul { color:#b8bed0; line-height:1.75; padding-left:18px; margin:13px 0 0; }
-.project-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; }
-.project { background:#151a30; border:1px solid rgba(255,255,255,.09); border-radius:calc(22px * var(--site-radius-scale)); padding:27px; }
-.project .number { color:#a99aff; font-size:.8rem; font-weight:800; letter-spacing:.12em; }
-.project h3 { margin:14px 0 9px; font-size:1.25rem; }
-.project p { color:#b8bed0; line-height:1.7; }
-.tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; }
-.tag { border:1px solid rgba(169,154,255,.25); color:#c9c0ff; background:rgba(115,87,246,.1); border-radius:30px; padding:6px 10px; font-size:.76rem; }
-.education-grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
-.language-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
-.language-card { background:#151a30; border:1px solid rgba(255,255,255,.09); border-radius:calc(18px * var(--site-radius-scale)); padding:22px; }
-.language-card h3 { margin:0 0 8px; }
-.language-card p { margin:0; color:#aeb5ca; line-height:1.65; font-size:.9rem; }
-.cert { display:flex; gap:15px; align-items:center; }
-.cert-icon { width:48px; height:48px; display:grid; place-items:center; border-radius:15px; background:rgba(115,87,246,.2); color:#c9c0ff; font-size:1.3rem; }
-.cert h3 { margin:0 0 5px; font-size:1rem; }
-.cert p { margin:0; color:#aeb5ca; font-size:.86rem; }
-.contact { text-align:center; background:linear-gradient(180deg,#101428,#17142e); }
-.contact .sub { margin:14px auto 0; }
-.contact-links { display:flex; justify-content:center; flex-wrap:wrap; gap:12px; margin-top:28px; }
-.whatsapp-float { position:fixed; right:24px; bottom:24px; z-index:50; display:flex; align-items:center; gap:10px; padding:13px 18px; border-radius:999px; background:#25d366; color:#082b17; font-weight:800; box-shadow:0 12px 32px rgba(0,0,0,.35); transition:transform .2s, box-shadow .2s; }
-.whatsapp-float:hover { transform:translateY(-3px); box-shadow:0 16px 38px rgba(0,0,0,.4); }
-.whatsapp-icon { display:grid; place-items:center; width:27px; height:27px; border:2px solid currentColor; border-radius:50%; font-size:16px; }
-.chat-widget { position:fixed; right:24px; bottom:88px; z-index:51; width:min(440px,calc(100vw - 32px)); max-height:min(620px,calc(100dvh - 120px)); overflow:auto; border:1px solid rgba(255,255,255,.14); border-radius:20px; background:#151a30; box-shadow:0 20px 60px rgba(0,0,0,.45); display:none; }
-.chat-widget.open { display:block; }
-.chat-head { display:flex; justify-content:space-between; align-items:center; padding:16px 18px; background:#25d366; color:#082b17; font-weight:800; }
-.chat-head button { border:0; background:transparent; color:inherit; font-size:1.35rem; cursor:pointer; }
-.chat-body { padding:22px; }
-.chat-welcome { margin:0 0 18px; color:#cbd2e5; font-size:1rem; line-height:1.7; }
-.chat-widget textarea { display:block; width:100%; min-height:150px; resize:vertical; padding:15px; border:1px solid rgba(255,255,255,.16); border-radius:12px; background:#0d1020; color:#fff; font:inherit; font-size:1rem; line-height:1.6; outline:none; }
-.chat-widget textarea:focus { border-color:#25d366; }
-.chat-send { width:100%; margin-top:14px; padding:14px; border:0; border-radius:10px; background:#25d366; color:#082b17; font-weight:800; cursor:pointer; }
-.chat-send:hover { filter:brightness(1.06); }
-footer { padding:25px 20px; text-align:center; border-top:1px solid rgba(255,255,255,.08); color:#8790aa; font-size:.82rem; }
-@media (max-width:850px) {
- .hero { grid-template-columns:1fr; padding-top:75px; min-height:auto; }
- .hero-card { max-width:500px; }
- .skill-grid { grid-template-columns:repeat(2,1fr); }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:Syne,"Plus Jakarta Sans",sans-serif;line-height:1.12;margin:0}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:99;border-radius:0 0 12px 0}
+.skip:focus{left:0}
+/* nav */
+.nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px clamp(18px,6vw,84px);background:rgba(255,255,255,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.brand{font-family:Syne,sans-serif;font-weight:800;font-size:1.25rem;letter-spacing:.04em}
+.brand span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.navlinks{display:flex;gap:26px;font-weight:600;font-size:.95rem}
+.navlinks a{padding:6px 2px;border-bottom:3px solid transparent}
+.navlinks a:hover{border-image:var(--grad) 1}
+.menu{display:none;background:#fff;border:1px solid var(--line);border-radius:12px;font-size:1.2rem;padding:6px 12px;cursor:pointer}
+/* layout */
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,5vw,48px)}
+section{padding:76px 0 8px}
+.eyebrow{display:inline-block;font-weight:800;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:12px}
+.section-head{max-width:760px;margin-bottom:34px}
+.section-head h2{font-size:clamp(1.9rem,4vw,2.7rem);margin-bottom:12px}
+.sub{color:var(--muted);margin:0;font-size:1.05rem}
+/* hero */
+.hero{position:relative;padding:84px 0 64px;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;pointer-events:none}
+.hero::before{width:520px;height:520px;background:radial-gradient(circle,#93c5fd,#c4b5fd);top:-220px;right:-120px}
+.hero::after{width:420px;height:420px;background:radial-gradient(circle,#fbcfe8,#fde68a);bottom:-240px;left:-140px}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .85fr;gap:48px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:9px;background:#ecfdf5;color:#166534;border:1px solid #bbf7d0;font-weight:700;font-size:.9rem;padding:8px 16px;border-radius:999px;margin-bottom:22px}
+.badge i{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(22,163,74,.18)}
+.hero h1{font-size:clamp(2.6rem,6vw,4.4rem);margin-bottom:16px}
+.hero h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:clamp(1.15rem,2.4vw,1.45rem);font-weight:800;margin:0 0 14px}
+.lead{color:var(--muted);font-size:1.1rem;max-width:620px;margin:0 0 30px}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:800;padding:14px 24px;border-radius:999px;border:2px solid transparent;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:var(--grad);color:#fff;box-shadow:0 14px 30px rgba(124,58,237,.32)}
+.btn.green{background:#16a34a;color:#fff;box-shadow:0 14px 30px rgba(22,163,74,.28)}
+.btn.outline{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn.outline:hover{border-color:var(--violet)}
+.hero-card{background:linear-gradient(160deg,#171b3d,#2a1660 60%,#4c1d95);color:#fff;border-radius:28px;padding:34px;text-align:center;box-shadow:0 30px 60px rgba(35,25,110,.35);position:relative}
+.hero-card::before{content:"";position:absolute;inset:0 0 auto;height:6px;border-radius:28px 28px 0 0;background:var(--grad)}
+.avatar{width:150px;height:150px;object-fit:cover;border-radius:50%;border:5px solid rgba(255,255,255,.85);box-shadow:0 16px 36px rgba(0,0,0,.35)}
+.hero-card h3{font-size:1.35rem;margin:18px 0 8px}
+.hero-card p{color:#dbe2ff;margin:0 0 22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chip{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:6px 13px;border-radius:999px;font-size:.85rem;font-weight:700}
+/* highlights */
+.highlights{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:8px}
+.highlight{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);border-top:6px solid var(--blue)}
+.highlight:nth-child(2){border-top-color:var(--violet)}
+.highlight:nth-child(3){border-top-color:var(--pink)}
+.highlight:nth-child(4){border-top-color:var(--amber)}
+.highlight strong{display:block;font-family:Syne,sans-serif;font-size:1.5rem;margin-bottom:4px}
+.highlight span{color:var(--muted);font-weight:600;font-size:.95rem}
+/* cards */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow)}
+.panel p{margin:0 0 14px;color:var(--muted)}
+.panel p:last-child{margin-bottom:0}
+.focus-item{display:flex;gap:12px;padding:13px 0;border-bottom:1px dashed var(--line);color:var(--muted)}
+.focus-item:last-child{border-bottom:0}
+.dot{flex:0 0 auto;width:12px;height:12px;border-radius:50%;margin-top:8px;background:var(--grad)}
+.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.skill{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .25s}
+.skill:hover{transform:translateY(-5px)}
+.skill::before{content:"";position:absolute;inset:0 0 auto;height:6px;background:linear-gradient(90deg,var(--blue),var(--cyan))}
+.skill:nth-child(2)::before{background:linear-gradient(90deg,#0d9488,#84cc16)}
+.skill:nth-child(3)::before{background:linear-gradient(90deg,var(--violet),var(--blue))}
+.skill:nth-child(4)::before{background:linear-gradient(90deg,var(--pink),var(--amber))}
+.skill:nth-child(5)::before{background:linear-gradient(90deg,var(--amber),#ef4444)}
+.skill:nth-child(6)::before{background:linear-gradient(90deg,var(--cyan),var(--violet))}
+.skill .icon{font-size:1.7rem;display:block;margin-bottom:10px}
+.skill b{font-size:1.08rem}
+.skill p{color:var(--muted);margin:8px 0 0}
+/* timeline */
+.timeline{position:relative;margin-left:10px;padding-left:34px;border-left:3px solid var(--line)}
+.timeline-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow);position:relative}
+.timeline-card::before{content:"";position:absolute;left:-46px;top:36px;width:19px;height:19px;border-radius:50%;background:var(--grad);border:4px solid #fff;box-shadow:0 0 0 2px var(--line)}
+.date{display:inline-block;font-weight:800;font-size:.85rem;color:#fff;background:var(--grad);padding:5px 14px;border-radius:999px;margin-bottom:14px}
+.timeline-card h3{font-size:1.4rem;margin-bottom:4px}
+.muted{color:var(--muted)}
+.timeline-card ul{margin:16px 0 0;padding-left:20px;color:var(--muted)}
+.timeline-card li{margin-bottom:8px}
+/* projects */
+.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.project{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .25s}
+.project:hover{transform:translateY(-5px)}
+.project-art{min-height:150px;display:flex;align-items:flex-end;padding:22px;color:#fff;font-family:Syne,sans-serif;font-weight:800;font-size:1.35rem;background:linear-gradient(125deg,var(--blue),var(--violet))}
+.project:nth-child(2) .project-art{background:linear-gradient(125deg,#0891b2,#2563eb)}
+.project:nth-child(3) .project-art{background:linear-gradient(125deg,var(--pink),var(--amber))}
+.project:nth-child(4) .project-art{background:linear-gradient(125deg,#0d9488,#65a30d)}
+.project-body{padding:26px;display:flex;flex-direction:column;gap:12px;flex:1}
+.project-body h3{font-size:1.3rem}
+.project-body p{color:var(--muted);margin:0;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{background:#eef2ff;color:#3730a3;font-weight:700;font-size:.8rem;padding:5px 11px;border-radius:999px}
+.project-links{display:flex;flex-wrap:wrap;gap:12px;font-weight:800}
+.project-links a{color:var(--violet)}
+.project-links a:hover{text-decoration:underline}
+/* edu/lang */
+.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.cert{display:flex;gap:18px;align-items:center}
+.cert-icon{flex:0 0 auto;width:62px;height:62px;border-radius:18px;display:grid;place-items:center;font-size:1.8rem;background:linear-gradient(135deg,#dbeafe,#ede9fe)}
+.cert h3{font-size:1.15rem;margin-bottom:4px}
+.cert p{margin:0}
+.lang-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.language-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow);text-align:center}
+.language-card h3{font-size:1.3rem;margin-bottom:8px}
+.language-card p{color:var(--muted);margin:0}
+/* resume + contact */
+.resume-band{background:var(--grad);border-radius:28px;padding:44px;color:#fff;box-shadow:0 28px 55px rgba(124,58,237,.32)}
+.resume-band h2{font-size:clamp(1.8rem,3.6vw,2.5rem);margin-bottom:12px}
+.resume-band p{margin:0 0 26px;max-width:720px;color:#f5f0ff;font-size:1.05rem}
+.resume-band .btn.primary{background:#fff;color:var(--violet);box-shadow:none}
+.resume-band .btn.outline{background:transparent;border-color:rgba(255,255,255,.8);color:#fff}
+.contact-links{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}
+footer{margin-top:84px;background:linear-gradient(160deg,#141a33,#241254);color:#cdd6ff;padding:40px 0;text-align:center;position:relative}
+footer::before{content:"";position:absolute;inset:0 0 auto;height:6px;background:var(--grad)}
+footer a{font-weight:700;color:#fff}
+/* whatsapp */
+.whatsapp-float{position:fixed;right:20px;bottom:20px;z-index:60;background:#16a34a;color:#fff;border:0;border-radius:999px;padding:14px 22px;font-weight:800;cursor:pointer;box-shadow:0 16px 36px rgba(22,163,74,.4)}
+.chat-widget{position:fixed;right:20px;bottom:86px;z-index:60;width:min(340px,calc(100vw - 40px));background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 28px 60px rgba(20,26,51,.25);overflow:hidden;display:none}
+.chat-widget.open{display:block}
+.chat-head{background:#14532d;color:#fff;font-weight:800;padding:16px 20px;display:flex;justify-content:space-between;align-items:center}
+.chat-head button{background:transparent;border:0;color:#fff;font-size:1.3rem;cursor:pointer}
+.chat-body{padding:20px}
+.chat-welcome{color:var(--muted);margin:0 0 14px}
+.chat-body textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:14px;padding:12px;font:inherit;resize:vertical}
+.chat-send{width:100%;margin-top:12px;background:#16a34a;color:#fff;border:0;border-radius:999px;padding:13px;font-weight:800;cursor:pointer}
+/* reveal */
+.reveal-init{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease;transition-delay:var(--d,0ms)}
+.reveal-init.visible{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal-init{opacity:1;transform:none;transition:none}
+  .btn,.skill,.project{transition:none}
+  .btn:hover,.skill:hover,.project:hover{transform:none}
 }
-@media (max-width:600px) {
- .navlinks { display:none; position:absolute; top:62px; left:0; right:0; padding:20px; flex-direction:column; background:#151a30; }
- .navlinks.open { display:flex; }
- .menu { display:block; }
- section { padding-top:58px; padding-bottom:58px; }
- .about-grid,.project-grid,.education-grid,.language-grid { grid-template-columns:1fr; }
- .timeline-card { grid-template-columns:1fr; gap:8px; }
- .skill-grid { grid-template-columns:1fr 1fr; }
- .hero { gap:35px; }
- .chat-widget { right:12px; bottom:82px; width:calc(100vw - 24px); max-height:calc(100dvh - 100px); }
- .chat-body { padding:17px; }
- .chat-widget textarea { min-height:125px; }
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .highlights{grid-template-columns:1fr 1fr}
+  .skill-grid{grid-template-columns:1fr 1fr}
+  .grid2,.project-grid,.edu-grid{grid-template-columns:1fr}
+  .lang-grid{grid-template-columns:1fr}
+  .menu{display:block}
+  .navlinks{display:none;position:absolute;top:64px;left:16px;right:16px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:18px;flex-direction:column;gap:14px}
+  .navlinks.open{display:flex}
+  section{padding-top:56px}
+  .resume-band{padding:32px 24px}
 }
-
-/* Attractive but lightweight motion enhancements */
-@keyframes heroRise { from {opacity:0; transform:translateY(28px)} to {opacity:1; transform:translateY(0)} }
-@keyframes cardFloat { 0%,100% {transform:translateY(0)} 50% {transform:translateY(-8px)} }
-@keyframes glowPulse { 0%,100% {opacity:.55; transform:scale(1)} 50% {opacity:.9; transform:scale(1.08)} }
-@keyframes accentShimmer { 0% {background-position:0% 50%} 100% {background-position:200% 50%} }
-.hero .eyebrow, .hero h1, .hero .lead, .hero .actions { animation:heroRise .75s cubic-bezier(.2,.75,.25,1) both; }
-.hero h1 {animation-delay:.12s}.hero .lead {animation-delay:.23s}.hero .actions {animation-delay:.34s}
-.hero-card {animation:heroRise .9s .18s both, cardFloat 6s 1.2s ease-in-out infinite; transition:transform .3s,border-color .3s,box-shadow .3s}
-.hero-card:hover {border-color:rgba(169,154,255,.45);box-shadow:0 32px 85px rgba(115,87,246,.18)}
-.hero:before {animation:glowPulse 8s ease-in-out infinite}
-.btn {transition:transform .25s ease,box-shadow .25s ease,filter .25s ease}
-.btn:hover {transform:translateY(-3px);box-shadow:0 12px 28px rgba(115,87,246,.22)}
-.navlinks a {position:relative;transition:color .2s ease}
-.navlinks a:after {content:"";position:absolute;left:0;right:0;bottom:-7px;height:2px;border-radius:2px;background:#a99aff;transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
-.navlinks a:hover:after {transform:scaleX(1)}
-.panel,.skill,.timeline-card,.project,.language-card,.cert {transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease}
-.panel:hover,.skill:hover,.timeline-card:hover,.project:hover,.language-card:hover,.cert:hover {transform:translateY(-5px);border-color:rgba(169,154,255,.4);box-shadow:0 14px 35px rgba(0,0,0,.2)}
-.tag {transition:background .2s ease,transform .2s ease}.tag:hover {background:rgba(115,87,246,.25);transform:translateY(-2px)}
-.reveal-on-scroll {opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.75,.25,1);transition-delay:var(--reveal-delay,0ms)}
-.reveal-on-scroll.is-visible {opacity:1;transform:translateY(0)}
-@media (prefers-reduced-motion:reduce) { *,*::before,*::after {animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal-on-scroll {opacity:1;transform:none} }
-
-
-/* ADVANCED UI/UX LAYER */
-:root{--accent:#8b5cf6;--accent2:#22d3ee;--glass:rgba(18,24,44,.68);--line:rgba(255,255,255,.11);--shadow:0 24px 70px rgba(0,0,0,.32)}
-body{background:radial-gradient(ellipse at 12% 8%,rgba(113,73,255,.14),transparent 36%),radial-gradient(ellipse at 88% 32%,rgba(34,211,238,.09),transparent 30%),var(--site-background);background-attachment:fixed}
-#app{isolation:isolate}
-.nav{border-bottom-color:rgba(167,139,250,.15);box-shadow:0 8px 34px rgba(0,0,0,.12);transition:padding .25s,background .25s}
-.nav.scrolled{padding-top:12px;padding-bottom:12px;background:rgba(9,12,25,.92)}
-.brand{display:flex;align-items:center;gap:4px;font-size:1.15rem;text-shadow:0 0 22px rgba(167,139,250,.3)}
-.brand span{color:var(--accent2);font-size:1.45rem}
-.navlinks a{position:relative;transition:color .2s}
-.navlinks a:after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:2px;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:transform .25s;border-radius:3px}
-.navlinks a:hover:after,.navlinks a.active:after{transform:scaleX(1)}
-.navlinks a.active{color:#fff}
-.hero{min-height:650px}
-.hero:before{width:580px;height:580px;right:0;top:0;background:radial-gradient(circle,rgba(139,92,246,.25),rgba(34,211,238,.07) 38%,transparent 70%);filter:blur(6px);animation:ambientPulse 9s ease-in-out infinite alternate}
-.hero h1 span{background:linear-gradient(110deg,#c4b5fd 5%,#a78bfa 40%,#67e8f9 92%);background-clip:text;-webkit-background-clip:text;color:transparent;text-shadow:none}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;padding:9px 13px;border:1px solid rgba(167,139,250,.22);border-radius:999px;background:rgba(139,92,246,.08);letter-spacing:.12em}
-.eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:#34d399;box-shadow:0 0 12px #34d399;animation:statusBlink 2s infinite}
-.hero-card,.panel,.skill,.timeline-card,.project,.language-card,.resume-card{background:linear-gradient(145deg,rgba(25,32,57,.88),rgba(13,18,35,.78));border-color:var(--line);box-shadow:0 12px 38px rgba(0,0,0,.13);backdrop-filter:blur(14px);transition:transform .28s ease,border-color .28s,box-shadow .28s}
-.hero-card{border-radius:30px;box-shadow:var(--shadow);transform-style:preserve-3d}
-.hero-card:after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(135deg,rgba(167,139,250,.45),transparent 40%,rgba(34,211,238,.28));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
-.avatar{box-shadow:0 0 0 7px rgba(139,92,246,.09),0 0 34px rgba(139,92,246,.23);transition:transform .35s}
-.hero-card:hover .avatar{transform:scale(1.04) rotate(-2deg)}
-.btn{position:relative;overflow:hidden;gap:8px;transition:transform .22s,box-shadow .22s,border-color .22s}
-.btn:before{content:"";position:absolute;inset:0;transform:translateX(-120%);background:linear-gradient(110deg,transparent,rgba(255,255,255,.17),transparent);transition:transform .55s}
-.btn:hover:before{transform:translateX(120%)}
-.btn.primary{background:linear-gradient(120deg,#7555f6,#8b5cf6 55%,#4f8df8);box-shadow:0 12px 32px rgba(115,87,246,.32)}
-.btn.primary:hover{transform:translateY(-3px);box-shadow:0 16px 38px rgba(115,87,246,.42)}
-.btn.outline:hover{transform:translateY(-3px);background:rgba(139,92,246,.1);box-shadow:0 10px 25px rgba(0,0,0,.15)}
-section{position:relative}
-.section-head h2{background:linear-gradient(110deg,#f4f5fb 35%,#c4b5fd 80%,#67e8f9);background-clip:text;-webkit-background-clip:text;color:transparent}
-.panel:hover,.skill:hover,.timeline-card:hover,.project:hover,.language-card:hover{transform:translateY(-6px);border-color:rgba(167,139,250,.34);box-shadow:0 20px 45px rgba(0,0,0,.22)}
-.skill{position:relative;overflow:hidden}
-.skill:before{content:"";position:absolute;left:0;top:0;height:2px;width:100%;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:transform .35s}
-.skill:hover:before{transform:scaleX(1)}
-.project{position:relative;overflow:hidden}
-.project:after{content:"↗";position:absolute;right:24px;top:22px;color:#a99aff;opacity:.5;font-size:1.1rem;transition:transform .2s,opacity .2s}
-.project:hover:after{transform:translate(3px,-3px);opacity:1}
-#scrollProgress{position:fixed;top:0;left:0;width:0;height:3px;z-index:100;background:linear-gradient(90deg,#8b5cf6,#22d3ee);box-shadow:0 0 12px rgba(34,211,238,.5)}
-#backToTop{position:fixed;right:24px;bottom:26px;z-index:50;width:46px;height:46px;border:1px solid rgba(167,139,250,.3);border-radius:15px;color:white;background:rgba(19,25,45,.85);backdrop-filter:blur(12px);box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transform:translateY(12px);transition:.25s;cursor:pointer;font-size:1.2rem}
-#backToTop.visible{opacity:1;pointer-events:auto;transform:translateY(0)}
-#pointerGlow{position:fixed;width:340px;height:340px;left:0;top:0;z-index:-1;pointer-events:none;border-radius:50%;background:radial-gradient(circle,rgba(139,92,246,.10),transparent 68%);transform:translate(-50%,-50%)}
-.reveal-on-scroll{transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--reveal-delay,0ms)}
-.reveal-on-scroll:not(.is-visible){opacity:0;transform:translateY(24px)}
-.reveal-on-scroll.is-visible{opacity:1;transform:translateY(0)}
-@keyframes ambientPulse{0%{transform:scale(.94);opacity:.72}100%{transform:scale(1.08);opacity:1}}
-@keyframes statusBlink{0%,100%{opacity:1}50%{opacity:.42}}
-@media(max-width:760px){.hero{min-height:auto;padding-top:75px;gap:35px}.nav{padding:14px 20px}.navlinks{background:rgba(10,14,28,.97);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:18px}.navlinks a:after{bottom:-4px}#pointerGlow{display:none}#backToTop{right:16px;bottom:16px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal-on-scroll{opacity:1!important;transform:none!important}}
-
-
-/* BEAST MODE: cinematic motion layer + refined interaction system */
-:root{--beast-violet:#8b5cf6;--beast-cyan:#22d3ee;--beast-pink:#ec4899}
-body{background:radial-gradient(ellipse at 15% 10%,rgba(91,33,182,.17),transparent 38%),radial-gradient(ellipse at 85% 42%,rgba(8,145,178,.12),transparent 42%),#080b17;background-attachment:fixed}
-#app{position:relative;isolation:isolate;z-index:1;background-color:transparent!important}
-#beastCanvas{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.76}
-.nav{transition:background .35s,border-color .35s,transform .35s}
-.nav.scrolled{background:rgba(7,10,22,.82);border-bottom-color:rgba(34,211,238,.2);box-shadow:0 10px 40px rgba(0,0,0,.18)}
-.brand{position:relative;text-shadow:0 0 24px rgba(139,92,246,.35)}
-.brand span{animation:brandPulse 2.8s ease-in-out infinite}
-.hero{overflow:hidden}
-.hero:before{background:radial-gradient(circle,rgba(139,92,246,.3),rgba(34,211,238,.09) 38%,transparent 70%);animation:nebulaDrift 11s ease-in-out infinite alternate;filter:blur(4px)}
-.hero:after{content:"";position:absolute;inset:8% 0 auto auto;width:45%;height:1px;background:linear-gradient(90deg,transparent,rgba(34,211,238,.5),rgba(139,92,246,.65),transparent);transform:rotate(-28deg);transform-origin:right;animation:laserSweep 7s ease-in-out infinite;pointer-events:none}
-.hero h1{animation:heroRise .9s cubic-bezier(.2,.75,.2,1) both}
-.hero h1 span{background:linear-gradient(100deg,#a78bfa 0%,#22d3ee 30%,#f0abfc 55%,#a78bfa 78%,#22d3ee 100%);background-size:250% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gradientFlow 6s linear infinite;text-shadow:0 0 38px rgba(139,92,246,.12)}
-.hero .eyebrow{display:inline-flex;align-items:center;gap:10px;padding:9px 13px;border:1px solid rgba(34,211,238,.2);border-radius:999px;background:rgba(34,211,238,.045);box-shadow:inset 0 0 20px rgba(34,211,238,.035);animation:eyebrowGlow 4s ease-in-out infinite}
-.hero .eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:#34d399;box-shadow:0 0 12px #34d399;animation:statusBlink 1.5s infinite}
-.hero-card{transform-style:preserve-3d;animation:cardFloat 6s ease-in-out infinite;border-color:rgba(139,92,246,.3);background:linear-gradient(145deg,rgba(32,38,68,.86),rgba(10,15,31,.82));box-shadow:0 30px 90px rgba(0,0,0,.36),0 0 45px rgba(139,92,246,.08);transition:border-color .35s,box-shadow .35s}
-.hero-card:before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;background:linear-gradient(135deg,rgba(34,211,238,.65),transparent 32%,rgba(139,92,246,.65) 68%,transparent);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;opacity:.5}
-.avatar{position:relative;animation:avatarHalo 4s ease-in-out infinite;border-color:rgba(34,211,238,.8);box-shadow:0 0 0 7px rgba(34,211,238,.04),0 0 35px rgba(139,92,246,.3)}
-.stat strong{background:linear-gradient(90deg,#fff,#a5f3fc,#c4b5fd);-webkit-background-clip:text;background-clip:text;color:transparent}
-.panel,.skill,.project,.language-card,.timeline-card{position:relative;overflow:hidden;transition:transform .4s cubic-bezier(.2,.8,.2,1),border-color .4s,box-shadow .4s;background-image:linear-gradient(145deg,rgba(255,255,255,.018),transparent 48%)}
-.skill,.project,.language-card{border-color:rgba(148,163,184,.13)}
-.skill:after,.project:after,.panel:after,.language-card:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 20%,rgba(255,255,255,.055) 48%,transparent 72%);transform:translateX(-130%);transition:transform .8s;pointer-events:none}
-.skill:hover:after,.project:hover:after,.panel:hover:after,.language-card:hover:after{transform:translateX(130%)}
-.skill:hover,.project:hover,.language-card:hover,.panel:hover{transform:translateY(-7px);border-color:rgba(34,211,238,.34);box-shadow:0 22px 50px rgba(0,0,0,.25),0 0 28px rgba(139,92,246,.08)}
-.timeline-card:hover{transform:translateX(7px);border-left-color:#22d3ee;box-shadow:0 15px 40px rgba(0,0,0,.22)}
-.btn{position:relative;overflow:hidden;isolation:isolate;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,border-color .25s}
-.btn:before{content:"";position:absolute;z-index:-1;top:-80%;left:-45%;width:35%;height:260%;transform:rotate(25deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.28),transparent);transition:left .7s}
-.btn:hover:before{left:130%}.btn.primary:hover{box-shadow:0 12px 38px rgba(115,87,246,.42),0 0 24px rgba(34,211,238,.12);transform:translateY(-4px) scale(1.025)}.btn.outline:hover{transform:translateY(-3px);box-shadow:0 0 25px rgba(34,211,238,.08)}
-#pointerGlow{position:fixed;z-index:2;width:370px;height:370px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(34,211,238,.075),rgba(139,92,246,.045) 35%,transparent 70%);transform:translate(-50%,-50%);mix-blend-mode:screen;transition:opacity .25s}
-#beastCursor{position:fixed;left:0;top:0;width:28px;height:28px;border:1px solid rgba(34,211,238,.75);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);box-shadow:0 0 15px rgba(34,211,238,.18),inset 0 0 10px rgba(139,92,246,.12);opacity:0;transition:width .18s,height .18s,background .18s,opacity .2s}
-#beastCursor:after{content:"";position:absolute;left:50%;top:50%;width:4px;height:4px;border-radius:50%;background:#67e8f9;transform:translate(-50%,-50%);box-shadow:0 0 10px #22d3ee}
-#beastCursor.active{width:44px;height:44px;background:rgba(34,211,238,.07);border-color:#c4b5fd}
-#scrollProgress{height:3px;background:linear-gradient(90deg,#8b5cf6,#22d3ee,#ec4899);box-shadow:0 0 15px rgba(34,211,238,.65)}
-#backToTop{background:linear-gradient(135deg,#7c3aed,#0891b2);box-shadow:0 0 30px rgba(139,92,246,.25);border:1px solid rgba(255,255,255,.16)}
-.techTicker{margin-top:32px;max-width:680px;overflow:hidden;border-top:1px solid rgba(148,163,184,.12);border-bottom:1px solid rgba(148,163,184,.12);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.techTickerTrack{display:flex;width:max-content;gap:26px;padding:13px 0;animation:tickerRun 28s linear infinite;color:#a5b4fc;font-size:.78rem;font-weight:750;letter-spacing:.13em;text-transform:uppercase}
-.techTickerTrack span{display:flex;align-items:center;gap:10px}.techTickerTrack span:before{content:"✦";color:#22d3ee;font-size:.7rem}
-#beastHUD{position:fixed;left:18px;bottom:16px;z-index:10;display:flex;gap:10px;align-items:center;padding:8px 11px;border:1px solid rgba(34,211,238,.15);border-radius:999px;background:rgba(7,10,22,.55);backdrop-filter:blur(12px);font-size:10px;letter-spacing:.12em;color:#94a3b8;pointer-events:none}
-#beastHUD i{width:6px;height:6px;border-radius:50%;background:#34d399;box-shadow:0 0 8px #34d399}
-@keyframes heroRise{from{opacity:0;transform:translateY(28px);filter:blur(8px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
-@keyframes gradientFlow{to{background-position:250% center}}
-@keyframes nebulaDrift{from{transform:translate3d(-20px,-10px,0) scale(.92)}to{transform:translate3d(35px,25px,0) scale(1.12)}}
-@keyframes laserSweep{0%,100%{opacity:0;transform:rotate(-28deg) translateX(0)}45%{opacity:.7}60%{opacity:0;transform:rotate(-28deg) translateX(-80px)}}
-@keyframes cardFloat{0%,100%{transform:translateY(0) rotateZ(0)}50%{transform:translateY(-9px) rotateZ(.35deg)}}
-@keyframes avatarHalo{0%,100%{box-shadow:0 0 0 7px rgba(34,211,238,.04),0 0 25px rgba(139,92,246,.25)}50%{box-shadow:0 0 0 11px rgba(34,211,238,.07),0 0 42px rgba(34,211,238,.25)}}
-@keyframes eyebrowGlow{0%,100%{box-shadow:inset 0 0 15px rgba(34,211,238,.025)}50%{box-shadow:inset 0 0 20px rgba(34,211,238,.1),0 0 15px rgba(34,211,238,.06)}}
-@keyframes statusBlink{0%,100%{opacity:1}50%{opacity:.35}}
-@keyframes brandPulse{0%,100%{text-shadow:0 0 8px rgba(34,211,238,.35)}50%{text-shadow:0 0 20px rgba(139,92,246,.8)}}
-@keyframes tickerRun{to{transform:translateX(-50%)}}
-@media(max-width:600px){#beastHUD{display:none}.hero:after{width:85%}.techTicker{max-width:100%}#pointerGlow,#beastCursor{display:none}}
-@media(pointer:coarse){#beastCursor{display:none}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}#beastCanvas,#beastCursor{display:none}}
-
-
-/* CLOUD / CYBER IT BACKDROP — subtle, cinematic, readable */
-html{background:#050914}
-body{
- background:
-   radial-gradient(ellipse at 78% 18%,rgba(14,165,233,.16),transparent 34%),
-   radial-gradient(ellipse at 12% 62%,rgba(99,102,241,.14),transparent 38%),
-   radial-gradient(ellipse at 52% 100%,rgba(8,145,178,.10),transparent 42%),
-   linear-gradient(135deg,#040812 0%,#071326 48%,#080b1b 100%);
- background-attachment:fixed;
+@media (max-width:520px){
+  .highlights,.skill-grid{grid-template-columns:1fr}
+  .actions .btn{width:100%;justify-content:center}
+  .hero{padding-top:52px}
 }
-body:before{
- content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.28;
- background-image:
-  linear-gradient(rgba(56,189,248,.10) 1px,transparent 1px),
-  linear-gradient(90deg,rgba(56,189,248,.10) 1px,transparent 1px),
-  radial-gradient(circle at center,rgba(34,211,238,.22) 1px,transparent 1.7px);
- background-size:54px 54px,54px 54px,54px 54px;
- mask-image:linear-gradient(to bottom,black 0%,rgba(0,0,0,.65) 45%,transparent 100%);
- animation:cloudGridDrift 28s linear infinite;
-}
-body:after{
- content:"";position:fixed;right:-8vw;top:8vh;width:min(52vw,700px);height:min(52vw,700px);z-index:0;pointer-events:none;opacity:.17;
- background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 480' fill='none'%3E%3Cpath d='M160 350H470C535 350 565 310 565 260C565 210 525 170 475 170C455 85 370 50 300 95C250 125 230 165 230 200C165 185 105 225 105 285C105 325 130 350 160 350Z' stroke='%2338BDF8' stroke-width='3'/%3E%3Cpath d='M320 170V290M260 230H380M260 230L290 200M260 230L290 260M380 230L350 200M380 230L350 260' stroke='%238B5CF6' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='320' cy='230' r='18' stroke='%2367E8F9' stroke-width='3'/%3E%3Cpath d='M160 350V410H260M470 350V410H380' stroke='%2338BDF8' stroke-width='2' stroke-dasharray='8 8'/%3E%3C/svg%3E");
- background-size:contain;background-repeat:no-repeat;filter:drop-shadow(0 0 24px rgba(34,211,238,.2));animation:cloudPulse 9s ease-in-out infinite alternate;
-}
-#app{position:relative;isolation:isolate;z-index:1;background:transparent!important}
-.nav,section,.hero,footer{position:relative;z-index:1}
-@keyframes cloudGridDrift{from{background-position:0 0,0 0,0 0}to{background-position:54px 54px,-54px 54px,54px -54px}}
-@keyframes cloudPulse{from{transform:translate3d(0,-10px,0) scale(.98);opacity:.11}to{transform:translate3d(-16px,12px,0) scale(1.04);opacity:.22}}
-@media(max-width:760px){body:after{right:-28vw;top:5vh;width:85vw;height:85vw;opacity:.10}body:before{background-size:38px 38px,38px 38px,38px 38px}}
-@media(prefers-reduced-motion:reduce){body:before,body:after{animation:none}}
 </style>
 </head>
 <body>
-<div id="app">
-<nav class="nav">
-<a class="brand" href="#home">KATHIR<span>.</span></a>
-<button aria-label="Toggle menu" class="menu" onclick="document.querySelector('.navlinks').classList.toggle('open')">☰</button>
-<div class="navlinks">
-<a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#resume">Resume</a><a href="#contact">Contact</a>
-</div>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" aria-label="Main navigation">
+  <a class="brand" href="#home">KATHIR<span>.</span></a>
+  <button class="menu" id="menuButton" aria-label="Toggle menu" aria-expanded="false" aria-controls="navlinks">☰</button>
+  <div class="navlinks" id="navlinks">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#resume">Resume</a><a href="#contact">Contact</a>
+  </div>
 </nav>
-<main>
+<main id="main">
 <header class="hero" id="home">
-<div>
-<div class="eyebrow">Cloud • DevOps • Technical Support</div>
-<h1>Hi, I'm<br/><span>Kathir Kaman.</span></h1>
-<p class="lead">I combine real-world operations experience with hands-on cloud and DevOps practice. I build practical projects, automate repeatable tasks, explore cloud deployments, and troubleshoot technical issues—with a focus on creating reliable, scalable solutions.</p>
-<div class="actions">
-<a class="btn primary" href="#projects">Explore my work ↗</a>
-<a class="btn outline" href="mailto:kathirkaman369@gmail.com">Contact me</a>
-</div>
-</div>
-<aside class="hero-card">
-<img alt="Kathir Kaman profile photo" class="avatar" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCACaALQDASIAAhEBAxEB/8QAGwAAAgMBAQEAAAAAAAAAAAAABAUAAgMGAQf/xABEEAACAQMCAwUDBwkGBwEAAAABAgMABBESIQUxQRMiUWFxFDKBBhUjM1KRoSRCVGJyk7HR4UNEgpLB8BY0RVNzg/Gj/8QAGQEAAwEBAQAAAAAAAAAAAAAAAAECAwQF/8QAIhEAAgICAgIDAQEAAAAAAAAAAAECERIxAyFBUQQTYSIy/9oADAMBAAIRAxEAPwDqGncEd0V6Zm27ornDZ8RXnxC3+MtXji4mCM3tuV/8orKi7Hd5fvDCTFGC52BY7CgoriSchpGzIu4NZpBdSfWyxOOmJBXq2dwpBVVJH64pUNOmEvczEAM+BqGcbZoxZtUbMA2cnbNBtayuo7mD1Ga2CTqhCqw+GaENpeCWuuW1YtIyOCeQFeKxPCnA0nu8qFjuZbdOyfUjPnGpDis5LlljWEOgyucEHJp2SMYple4txghgm4Iq91dtBqDxtgjZkGaVNdi3PaM8YKrtkk59aU3fGCW0m5aNfJiCKTyehPoKkuzeM8TWiM2O4XQjeirI6yQFCsy95T4//aSw3XELqQx218WxghSclqdLJcu79pF3iowSMb+FZOLQRNBbLb3kkwbVpTUAT1P8q8hvDDL9WNJPIVe5YIgJ94qcjoaUW17Kbh4TC697YspwFG5OahxbK0FTiS/nkDO8TK2pdgNPx86pfTLZ9hEsgOB3pGU5bwxVLi6iS39qdZChOIwFOrPIk/zoa7u5HS3DRh43QlseAOMVdMlm0l9II5baWUFpkwjMo3HkazuInsO4rdplMo2rGrzoFjDeYWON+6mF/Ubw3qovI7aG3tr9X0QS6x4+g8sjeqUVoljmylcwIjhwSSrKR1qjxSzyqMBxqCrsAAOtY/OEdvYwTPM7FxIR3c6nPX4VLa5to7cStKAkaaVJ56jzP4mpUMXYAt5A6Tt7Pb4jViQWXp45phwy1t7yKGa6UiOFSQBzJzyFYzcQt3lXRKhRlC6f9Pv3rWHiESOgQaFIO4PIjqKU266KglfY3mj4WrKDFMe6CNAYjFSgRxiN9xdk/soKlYXP0bYR9ixdUg0s2rbIoS9d1kCglQPCnthwm3BIS+SQjbZDVOJcJgDKZL+GLbbWpGa64ro5/ABwZ2eKQscgNgCmmkaRVeHcOggt303tu4LA6lBo32aL9Ki+41aGYW03YS5Iyp2NMOWGHI0J7LH+lRfjRNqEVeza4jb7OCaTLiwa4tmuomdGIZG3BJ5eVYzSRxQFpGClU1bnntypqsawoctnJJyBmkHFbF7qzMkTLqC6QOtC7CRzV3fSTztISNTHkTyFXt+BXvEYmnDLjpnrWNnYsS8k6sAnTrXR8O4jMkfYW1pqwpKktzrWUq0KML2cvLbXnD7kJIjJJ+aQf4Gu1huYDbR4iuUZwC515Hng0DcrPxW2BuoBF2TZLKN8UygvVW2Fvp1ADbvYJHhWc5J7GlTMpZWWIFC6sMhSdzUspbiWRYSdWNyx50QLiW4laa2kVMKADLgDfpWwuJEjftJ7ZX2CFsBc9fWo8D8iviPGBFdGNGiwuxBXO9eQ38sqgmOEjpsRRbcPebJY8KkJ3yVqycOuVACQ8PIH2ZCKtJUS2/YKblettH47Gs5JYJSO1tA+PEg1a8c2s3ZTWUWrGcpKSKyS5gZsNaMPSWnS9Ct+zYizkiRXtO6m6gAbVgbThrA/kzjr7v8AWt1ubUDBt5h6OKgurLlouB9xooLYKeH8JbdoWHnpNaexcNdI4gxCx50jSds0QJbE5BacEj7IqsXsQcEzTAecdFBbKJwuxQYSUgfGpRmbE/3l/wB3UpUh2AWd/wCwwlYhl2GCzb4oa/u5b0fSkMVG2DRLWaBcLMmQOeKzfh8Wje6QYPh0rFJ2LGQTwsKeGTaQcxsgO1bq24q0VxbRWs8YkUGbB25DFZK8AI+mU1oh4s1z3q8bYg1XtoAfrh94qe0W77CUZpjpjeyuBNFg++vP+dZQAG0kBAPPn6UtjvIYpAyygEVsvErdYiiuCSPGpKQpkf2WdtYB7Q6hnqK19ouLm4QcPREZNySNhVeJ2ZutN0vdiWLswT1bJO1KouIezgq4bI5FTg1pjY86HdzxC7s4ZEu0yoTOSBhm6YxXP/OL3LYeKPHPCjFacT4g9xaRRkMq+LblqBtV7zHwqlGjKUrD5OJO0QhZVKAg4Irw3wlOZEU42UAUMFyd6tJoBGOdOkSPeH3qSIe0tUkbPMtiixcwDnYL+8NJ+FyDU3WmDShVO1S0NMOjmsGX6Sx38nNel+GKf+Rcej/1oG24zCoEbWMbuPzi3Otfn1RuLCAetKmMvNLw8uNFpMPHD1gz2HPsbkH1FFxcadiPyS3GQTyrX54b9Eg+6gBdr4eDkpdg+grwycPY7NdD/BTE8YfBVrSDBHhSCVJnuH0yGNendJB+6mhX+DJfYcfWXH7upWdlHMluBKCzZO4B3qUgv8LfOXE/GD4JXo4lxBBjVbt/gqMANhWTLk86dIMmZz8d4hE5Xsbc4/VFDn5Q3x/ulv8A5R/KpeL9MceA/hQw/jTpBkws8avtRDWdtkfqCoeN3UZwbK2+CiqzYVnB55rGY95c7ZAzRSDJhUHEry7lWOGxgZ2bAAUV1FlwsxprvIoHlP5iLsPj1pX8lYiO1uMZPuj+JrovpcB0kDL4EYpqKXYZNgt/bG4s3iCqNsKAPdI5VxUkCtIcrg9RX0BmZlyo36qaS3/DEe4lliXcAOwx49R8QaU7q0XxtaYstOH23FR7BN9HIih45FG/mPMcqC4n8m7rhUZmjInhPNlG6+op9w23W5EskZ0SQMpRx0ODkelOoZzISskZUEEEH8fhTj2hciqR8sMjZqZJbejeK2fsfFJ4TgBWJX0O4rBY1JxqFMgYcHuJLcv2aRtnHvrnFN/brg80tx/66UWUWgk6gc+FHcj1qGh20E+3TKdo7b4RCvTxK5H5tv8Au6FJ8Kr3ugzRSDJhJ4pchvet1Ph2Yq3zjd7ASQ/CMUpni1XGXZ0BHNRW1qnZgssjuDy1DlRSDJjQcQuz/ap+7FEw8QvxGNIDjx7OlHbOAc0P89cQt27OKZljHIaaWIWdIL/iJ5xf/malc78/8U/SH+6pToLC3Y4UDqBVCT/WiVsp2I1IQMdTWqWDgYbH31LnQqYkuhmcnpgVjgjc8q6FuErI2SwG3QZr35jjYbFv8tNT/B0xHOQZG8wN/hWTr3F5kkV0rcDiLhjq5Y3xXvzXbJjIG3i1GY8WW+Tx0WCftE/jTcERPvvE/wCBpfAEheMJgKdsCmKALlHGVPStlogxuIlXVGw1RsMr5eVLJDcW08Yt5CqvlBsOfP8AHFOjGREVHeUDKnqPKld4jPCyRbOO9GfPmKcexM2sJEtbRnk7jPKBgD3idsUU2VRgnNCQPupNPN7bZ21xGGGJEJB6Et3qbXDdlJLqxoZevSnjQ7s5n5Z8PfVb3kKFy40OFGdxyNc9DY3znuWsv+WvotwjXXDXSI4lAynXcVywu7liR2zqc46CspWmUqrsJ4NwOUQ9pddxjyXqKZjhMQB+k2pPq/7t+wP7dZuFfaO5eTx7xrJptlfyNzwqANk3AUeZFeeyWCHMl2PvFKmiQncEjzOaqbaL7Ap0xWho3zOMargNjzqy3XBosYOrHkTSxbdAowoGN+VSSMCMbUUFr0NTxbho3SF29Eqo4xadLJz6gUrjQ5PpW6JnmRyooMg0ccQDC2WB6ipQIj26VKKC2bt8p7QfVwsx9Caxf5Uv/ZWh+IFBRRICNhnNeiEopIHdPnVYoM2b/wDEd+/uRKg9azk4rxOQA9qFB8K8EIZdsbDOAK8f3AMUYoWTMZJ7593umx5VmY5ZB3p5Tv8AardVBHOrKgweZp0hZMfWsZisYIz7yoCCaOu+K2llGDO2WA5Iuoj+VZtbkwQunIopx4bUBcwgk6kG/vAitGCDYuPJNvHC+noWbH4CrmTt1LxoA+cYPSuZVjY3Bic93mh8RTBL7SNmI9KyUmn2auCa6LWjlbue0K4Rj2yjPnv+NMuM3CpbA75YgbUrN1E0qynPaJnDevOpeXqXYXtT7vLG1aPkT0R9bRW248ISUiibVy752HwoO6Ru3aQgkOdQIFWPsOvWwBbx1Gire9tmkSMFCpIBFZOTbLwVCdbK4nmZ4UVlJ/OzW1pZXUE8ntCqFIGkryNOorq2TZFVBnOK8V4jfKktz2cbjIB6/skf60shfWAgZBquCOmK6FrC3ijUwR9s0hwGbvKPM46UHNbJFM6Y5H8KjkngrZAq7xAxyBqOSy+hpmLZSMAVotqBzAxWX3N6QbFUUbFSQCRW8Vu+58qZJBGvLar6YxtvQ5cj0h4sAFqcVKPGnHug1KnHk9jwZzyjv5G4B+6veR1YDAHOKojblV3A616xVcjfAO2Nq7SD3tJGOQMeIFUYNoCtsRtV2kaMOQANuZ51msjSYZzk9fKgR5oKnfkPGvV2U4YA5qadRJ5gVbsyUYgZI50WB0vDZHueGRNEwDqNDeO1ZXEMurLZJoPgjgCWN3KYwwxzNMb25cERxdzC95/AAVcXYMWXfDzeQlTojdd1djuPhSyKxnhvFE8oePoOWo/y606WTtIPosk9WbrQt2ZWuIJQuVQNqGrG9Ol5Fk/A1hhh1IqxRFidyRyrO84nFw/AT8oL5AjVcnz+FBSySpZxxWqKxZsMxONI6k+lbcPYC4ldY9KfaO5c450+ibYMttDxYvPdcPNsy4AwxGr1G1Ufg9krCSNCjDdSD1pxxKfRw4kYOogUj7VwxkeQnPgOXpVJRrRLlK9gt1aT2wJibtVUb7br6+NCxXSxApInaxe+yjp4keVMwuvDs7AL4Gh/ZbcAhEKkroVl655/wrKUFfRtHldUzoOCywB3W1klkiONj7qehrXiPduj5gUPw6QKEjjGlRjYcgBRXFnjjtVuZQcLscedTKFRHGVyBlOTW6RnG4+/akx4ySSLeE+p2rGS6vJ/fl0jwWsuzVtD6Wa2gGZpkXyFCPxe0H1UbynyG1KCox3hlvE0QFCjOMZoonIJbjMoOEtUA8zUoN8aqlHQsmYlBueWelZOCzFTyzzpt7DqUBnHnWhsIXUDSQwHvZpfbXgnFiYodWljkDrWsULKzLhu9yzyponDoA4YsTgYwaIWKNQoGMLyozk9IaiwCKyBQb7nxoqCw0HIUtW+uOM7AV412QMLkVGEn/plKJFhWGfWUVFG+KWTXrdpJMVyvaaCM5NETzsw6k9BmufuTepLIRGrI5ydJwQfEVvxKMOiZxb0dAt0oCqiNll1DbpWT3GdjgHwpFLxK5iwJIZG0jZgMVhJxrUMPDIp8cVq6ZFNHS2aieR20ltIGw9etFxktJIrbeHkKR/Ja/8AaLudSGUBAVJ5nfen0A/KZMg4JzzzTRLPOLsIuGox5F8Y/wB+lJFbVuNWBTvjtwbfheUXUe1GAB4g1zTXN3Me8/Zg9BuaTm10NQT7Ye0yoo1YRfFjihlnjabTDI7AnJJGFFZR2q51Nlj4nc0RGigcsct6hybY8Uh7ZJsxBy2Ac0d2Qu7Ca3cDvqQPXp+NL7E5UY6/xpjbModj6GtdohdM5KFdL4YYI2IrZD40Vxu29m4gzKO5KNY9ev40IgLcq5pOjQs2M1ctvjHKvVgJTJ51sIRqyaxfKkFmSwM66t6lFpC+kaeVSj7IgbLj/wC17RvssXgfga89jT7TVsbWgPFVwB1o02Snk5+6vPYvBs+ooHaAtOetTsSRywKM9kccitRrcxgF+XjmkO0BLAueZJrP2TJLEYz40XLdQ26ZYgUm4jxmRhiBGP6x2FAN1s0mWCJtLHekt/cRbqgBx8aqTJOS0jZzWLxKgGBvVpGcp+g75NOx4nuNKmM8+tdNGzC4O++OlcvwqQQ30b+ePvFdLEfyoFgdxzHStYMxke8aZW4YxfIAdeQ9a56Iq/eXOnz510fHlzwa5lPJFDEDfkRXK2Mgltta5AJIGamY0HKfwqE88fGqp67Voilo2AydwKysYw4c+qJl6p3hvTRXCzJJzVxg0ksg0U4YjC8j505j71vpznB2xzrbimpKiJbJxqDtLFXPOJ+fkf8AYpNGgRthsa6Jgt1w+VCNypB9elI4lO1cfyU1Iez1VIPLIrZYwTz51oiqwBGM1YqBvkfCuQpKiulgMDGPWpWrXEKnBiyfJjUp0vY+g/GDUNQ1B7o9K7yybV4WAGa8PMUHMx7TGTyNJsaRvNexxIWZwAOZzSPiPHllGi2BY/a5ClnE3ZuJaWYlQNgTtXgAwdquMb2S3Wj1jJJh5TknfNZXHdO25I50R+Yv++tCzfW1dUQ3ZWI/a5YrKY97J3rdPrQOn9apLyb/AH40gM4sl8rt/pXYImiVVDh5QmSB51yMPvfCuoBIuY8EjCiqgSw2W1MllNHOcI8bKQeoxXJx2nsQaBW1KGOCeYrs2AazLMMkdTXKIB2w9ankdIaNbe3O7PsOg8aKiiVRjxrxOlbLzWvPlNsVllUN6jzoqxudM6wyocsdmUbGgk5j1q3/AFC188g1r8aTUqEPl04kCc+o5/hSNRp6H4U/UAMcDHpSQ/Wt61fyvBRF3Hd617pBOSDkVE96vR7x9K4RrsgG2yE1KOTZFxttUrVcd+TTBH//2Q=="/>
-<h3>Cloud, DevOps &amp; Solution Builder</h3>
-<p>Turning technical concepts into practical projects through AWS, Linux, scripting, containers, CI/CD and application development.</p>
-<div class="quickstats">
-<div class="stat"><strong>2+</strong><small>Years at Cognizant*</small></div>
-<div class="stat"><strong>AWS</strong><small>Cloud platform</small></div>
-<div class="stat"><strong>3</strong><small>Languages</small></div>
-</div>
-</aside>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge"><i aria-hidden="true"></i> Open to Cloud / DevOps opportunities</span>
+      <h1>Hi, I'm <span class="grad">Kathir Kaman J</span></h1>
+      <p class="role">AWS Certified DevOps Engineer – Professional</p>
+      <p class="lead">I combine real-world operations experience at Cognizant with hands-on AWS, DevOps automation, and modern web development — building reliable cloud infrastructure, CI/CD pipelines, and practical software for growing businesses.</p>
+      <div class="actions">
+        <a class="btn primary" href="#resume">View Resume ↓</a>
+        <a class="btn green" href="#resume">Download Resume</a>
+        <a class="btn outline" href="https://github.com/Kathir9650" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a class="btn outline" href="https://www.linkedin.com/in/kathir-kaman-148b682b6" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <img alt="Kathir Kaman profile photo" class="avatar" src="data:image/jpeg;base64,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"/>
+      <h3>Cloud • DevOps • Web</h3>
+      <p>Chennai, India · Building Cloud Pixel Technologies</p>
+      <div class="chips"><span class="chip">AWS</span><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">Terraform</span><span class="chip">CI/CD</span><span class="chip">Linux</span></div>
+    </aside>
+  </div>
 </header>
-<section id="about">
-<div class="section-head"><span class="eyebrow">A little about me</span><h2>From learning technology to building solutions.</h2><p class="sub">I enjoy understanding how systems work, building useful applications, automating workflows, and improving reliability through structured troubleshooting.</p></div>
-<div class="about-grid">
-<div class="panel"><p>I currently work at Cognizant in data operations, where I process and validate high-volume transactions, maintain quality and SLA targets, analyze operational data, and coordinate with teams to address issues. Alongside my professional role, I have developed hands-on knowledge of AWS and DevOps technologies.</p></div>
-<div class="panel focus-list">
-<div class="focus-item"><span class="dot"></span><span>Build and improve practical web and Python projects, with an interest in taking applications from development towards cloud deployment.</span></div>
-<div class="focus-item"><span class="dot"></span><span>Practise infrastructure, containers, CI/CD workflows, scripting, monitoring concepts, and systematic troubleshooting.</span></div>
-<div class="focus-item"><span class="dot"></span><span>Bring process discipline, quality focus, and cross-team coordination from professional operations experience.</span></div>
+
+<div class="wrap">
+  <div class="highlights" aria-label="Highlights">
+    <div class="highlight reveal"><strong>AWS Pro</strong><span>DevOps Engineer – Professional certified</span></div>
+    <div class="highlight reveal"><strong>Cognizant</strong><span>Process Executive – Data, Chennai</span></div>
+    <div class="highlight reveal"><strong>3 Projects</strong><span>Featured builds with live links</span></div>
+    <div class="highlight reveal"><strong>3 Languages</strong><span>Tamil · English · Hindi</span></div>
+  </div>
+
+  <section id="about">
+    <div class="section-head reveal"><span class="eyebrow">About me</span><h2>From operations discipline to cloud engineering.</h2><p class="sub">I enjoy understanding how systems work, automating repeatable tasks, and improving reliability through structured troubleshooting.</p></div>
+    <div class="grid2">
+      <div class="panel reveal">
+        <p>I currently work at <strong>Cognizant Technology Solutions</strong> in Chennai as a Process Executive – Data, where I process and validate high-volume transactions, maintain quality and SLA targets, analyse operational data, and coordinate with teams to resolve issues.</p>
+        <p>Alongside my professional role, I earned the <strong>AWS Certified DevOps Engineer – Professional</strong> certification and build practical projects — including <strong>Cloud Pixel Technologies</strong>, my studio for websites, AWS cloud infrastructure, and DevOps automation.</p>
+      </div>
+      <div class="panel reveal">
+        <div class="focus-item"><span class="dot"></span><span>Build and deploy practical web applications, from development to cloud hosting.</span></div>
+        <div class="focus-item"><span class="dot"></span><span>Automate infrastructure and delivery with Terraform, Ansible, Jenkins, and GitHub Actions.</span></div>
+        <div class="focus-item"><span class="dot"></span><span>Bring process discipline, quality focus, and cross-team coordination from operations experience.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="section-head reveal"><span class="eyebrow">What I work with</span><h2>Technical skills</h2><p class="sub">A hands-on toolkit for cloud infrastructure, automation, containers, and modern web development.</p></div>
+    <div class="skill-grid">
+      <div class="skill reveal"><span class="icon" aria-hidden="true">☁️</span><b>AWS Cloud</b><p>EC2, S3, IAM, VPC, EKS, RDS, CloudWatch, Lambda, Auto Scaling</p></div>
+      <div class="skill reveal"><span class="icon" aria-hidden="true">🐳</span><b>Containers</b><p>Docker, Kubernetes — Pods, Deployments, Services, Ingress</p></div>
+      <div class="skill reveal"><span class="icon" aria-hidden="true">🏗️</span><b>Infrastructure as Code</b><p>Terraform, Ansible, CloudFormation</p></div>
+      <div class="skill reveal"><span class="icon" aria-hidden="true">🔁</span><b>CI/CD &amp; Version Control</b><p>Jenkins, Git, GitHub, GitHub Actions</p></div>
+      <div class="skill reveal"><span class="icon" aria-hidden="true">🐧</span><b>Linux &amp; Scripting</b><p>Linux administration, Bash, Python, command-line troubleshooting</p></div>
+      <div class="skill reveal"><span class="icon" aria-hidden="true">🌐</span><b>Web Development</b><p>React, JavaScript, HTML, CSS, responsive interfaces</p></div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="section-head reveal"><span class="eyebrow">Career journey</span><h2>Professional experience</h2></div>
+    <div class="timeline">
+      <article class="timeline-card reveal">
+        <span class="date">Oct 2024 — Present</span>
+        <h3>Process Executive – Data</h3>
+        <div class="muted">Cognizant Technology Solutions · Chennai, India</div>
+        <ul>
+          <li>Process and validate high-volume cheque transactions using Citrix Workspace and Multi-Image RPS.</li>
+          <li>Maintain transaction accuracy while meeting SLA, turnaround-time, and quality requirements.</li>
+          <li>Analyse operational data and prepare reports using Microsoft Excel and Power BI.</li>
+          <li>Coordinate with cross-functional teams to address process issues and maintain productivity.</li>
+          <li>Contribute to process improvement and reduction of manual effort.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="section-head reveal"><span class="eyebrow">Selected work</span><h2>Featured projects</h2><p class="sub">Real builds — a live business website, business software, this portfolio, and a computer-vision application.</p></div>
+    <div class="project-grid">
+      <article class="project reveal">
+        <div class="project-art">Cloud Pixel Technologies</div>
+        <div class="project-body">
+          <h3>Business Website — Web, Cloud &amp; DevOps Studio</h3>
+          <p>Colourful, fast website for my studio offering websites, AWS cloud infrastructure, and DevOps automation — with pricing plans, WhatsApp enquiry flow, custom domain, and SEO setup.</p>
+          <div class="tags"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Vercel</span><span class="tag">AWS</span></div>
+          <div class="project-links"><a href="https://cloudpixeltechnologies.dpdns.org/" target="_blank" rel="noopener noreferrer">Live site ↗</a><a href="https://github.com/Kathir9650/cloudpixel-technologies" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+        </div>
+      </article>
+      <article class="project reveal">
+        <div class="project-art">WholesalePro</div>
+        <div class="project-body">
+          <h3>Grocery Wholesale Billing &amp; Inventory</h3>
+          <p>Business software for wholesale distributors covering stock, orders, billing, and reports — built to replace manual registers with a simple digital workflow.</p>
+          <div class="tags"><span class="tag">JavaScript</span><span class="tag">Inventory</span><span class="tag">Billing</span></div>
+          <div class="project-links"><a href="https://github.com/Kathir9650/WholesalePro" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+        </div>
+      </article>
+      <article class="project reveal">
+        <div class="project-art">Portfolio</div>
+        <div class="project-body">
+          <h3>Personal Portfolio Website</h3>
+          <p>This responsive portfolio showcasing my cloud engineering profile, skills, projects, and resume — designed, built, and deployed by me on GitHub Pages.</p>
+          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span></div>
+          <div class="project-links"><a href="https://github.com/Kathir9650/kathir-kaman-portfolio" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+        </div>
+      </article>
+      <article class="project reveal">
+        <div class="project-art">Object Detection</div>
+        <div class="project-body">
+          <h3>Object Detection, Tracking &amp; Counting</h3>
+          <p>Computer-vision application to detect, track, and count objects in images and video streams, with multi-object tracking and visualised results for analysis.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Computer Vision</span></div>
+          <div class="project-links"><a href="https://github.com/Kathir9650" target="_blank" rel="noopener noreferrer">More on GitHub ↗</a></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="section-head reveal"><span class="eyebrow">Learning &amp; credentials</span><h2>Education and certifications</h2></div>
+    <div class="edu-grid">
+      <div class="panel cert reveal"><div class="cert-icon" aria-hidden="true">☁️</div><div><h3>AWS Certified DevOps Engineer – Professional</h3><p>Amazon Web Services (AWS)</p></div></div>
+      <div class="panel cert reveal"><div class="cert-icon" aria-hidden="true">🎓</div><div><h3>B.Sc. Computer Science</h3><p>Karan Arts and Science College · 2021–2024</p></div></div>
+    </div>
+  </section>
+
+  <section id="languages">
+    <div class="section-head reveal"><span class="eyebrow">Communication</span><h2>Languages</h2><p class="sub">I can communicate with people in three languages.</p></div>
+    <div class="lang-grid">
+      <article class="language-card reveal"><h3>Tamil</h3><p>Native language · Speak, read, and write fluently.</p></article>
+      <article class="language-card reveal"><h3>English</h3><p>Professional working proficiency.</p></article>
+      <article class="language-card reveal"><h3>Hindi</h3><p>Good communication skills · Speak and understand comfortably.</p></article>
+    </div>
+  </section>
+
+  <section id="resume">
+    <div class="resume-band reveal">
+      <h2>View or download my resume</h2>
+      <p>Updated AWS / DevOps / Cloud resume — AWS Certified DevOps Engineer – Professional, featuring AWS, Terraform, CI/CD, Docker, Kubernetes, Linux, and cloud projects. For AWS Cloud Engineer, DevOps Engineer, Cloud Support, and Junior Cloud Engineer opportunities.</p>
+      <div class="actions">
+        <a class="btn primary" href="#view-resume" id="viewResumeButton" target="_blank" rel="noopener noreferrer">View Resume ↗</a>
+        <a class="btn outline" download="Kathir-Kaman-AWS-DevOps-Cloud-Resume.pdf" href="#download-resume" id="downloadResumeButton">Download PDF ↓</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="section-head reveal"><span class="eyebrow">Let's connect</span><h2>Have an opportunity in mind?</h2><p class="sub">I'm open to opportunities in Cloud Support, AWS, DevOps, and Technical Support — and to freelance website/cloud projects through Cloud Pixel Technologies.</p></div>
+    <div class="contact-links reveal">
+      <a class="btn primary" href="mailto:kathirkaman369@gmail.com">✉ Email me</a>
+      <a class="btn green" href="https://wa.me/919650515004" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+      <a class="btn outline" href="https://www.linkedin.com/in/kathir-kaman-148b682b6" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      <a class="btn outline" href="https://github.com/Kathir9650" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      <a class="btn outline" href="https://cloudpixeltechnologies.dpdns.org/" target="_blank" rel="noopener noreferrer">Cloud Pixel Technologies ↗</a>
+    </div>
+    <p class="muted" style="margin-top:20px">Chennai, Tamil Nadu, India</p>
+  </section>
 </div>
-</div>
-</section>
-<section id="resume">
-<div class="section-head"><span class="eyebrow">Updated Resume</span><h2>View or download my resume</h2><p class="sub">Updated AWS / DevOps / Cloud resume — AWS Certified DevOps Engineer – Professional, featuring AWS, Terraform, CI/CD, Docker, Kubernetes, Linux, and cloud projects.</p></div>
-<div class="education-grid">
-<div class="panel">
-<h3>Kathir Kaman J — Cloud Engineer | DevOps Engineer</h3>
-<p class="muted">For AWS Cloud Engineer, DevOps Engineer, Cloud Support, and Junior Cloud Engineer opportunities.</p>
-<div class="actions">
-<a class="btn outline" href="#view-resume" id="viewResumeButton" target="_blank" rel="noopener noreferrer">View Resume ↗</a>
-<a class="btn primary" download="Kathir-Kaman-AWS-DevOps-Cloud-Resume.pdf" href="#download-resume" id="downloadResumeButton">Download PDF ↓</a>
-</div>
-</div>
-</div>
-</section>
-<section class="skills" id="skills">
-<div class="section-head"><span class="eyebrow">What I work with</span><h2>Technical skills &amp; building capabilities</h2><p class="sub">A growing hands-on toolkit for developing applications, working with cloud infrastructure, automating delivery tasks, and supporting reliable systems. These are skills practised through learning labs and projects.</p></div>
-<div class="skill-grid">
-<div class="skill"><b>☁ AWS Cloud</b><p>EC2, S3, IAM, VPC, EKS, RDS, CloudWatch, Lambda, Auto Scaling</p></div>
-<div class="skill"><b>⌘ Linux &amp; Scripting</b><p>Linux administration, Bash, Python, command-line troubleshooting</p></div>
-<div class="skill"><b>♧ Containers</b><p>Docker, Kubernetes, Pods, Deployments, Services, Ingress</p></div>
-<div class="skill"><b>↗ CI/CD &amp; Version Control</b><p>Jenkins, Git, GitHub, GitHub Actions, GitLab CI</p></div>
-<div class="skill"><b>⚙ Infrastructure as Code</b><p>Terraform, Ansible, CloudFormation</p></div>
-<div class="skill"><b>▤ Databases &amp; Data</b><p>SQL, MySQL, PostgreSQL, Excel, Power BI</p></div>
-<div class="skill"><b>◉ Monitoring</b><p>CloudWatch, logs, performance monitoring, alerting concepts</p></div>
-<div class="skill"><b>◎ Operations</b><p>Data validation, SLA/TAT tracking, quality, team coordination</p></div>
-<div class="skill"><b>⌘ Application Building</b><p>Python fundamentals, HTML, CSS, JavaScript, responsive web interfaces, project development</p></div>
-<div class="skill"><b>🚀 Build &amp; Deployment Practice</b><p>Application setup, AWS hosting concepts, deployment planning, environment configuration, troubleshooting</p></div>
-<div class="skill"><b>🔍 Troubleshooting</b><p>Command-line investigation, log review, issue isolation, validation, root-cause thinking</p></div>
-<div class="skill"><b>🔐 Cloud &amp; Platform Fundamentals</b><p>IAM access concepts, networking basics, security groups, VPC, permissions and operational best practices</p></div>
-</div>
-</section>
-<section id="experience">
-<div class="section-head"><span class="eyebrow">Career journey</span><h2>Professional experience</h2></div>
-<div class="timeline">
-<article class="timeline-card">
-<div class="date">Oct 2024 — Present</div>
-<div><h3>Process Executive – Data</h3><div class="muted">Cognizant Technology Solutions · Chennai</div>
-<ul>
-<li>Process and validate high-volume cheque transactions using Citrix Workspace and Multi-Image RPS.</li>
-<li>Maintain transaction accuracy and follow SLA, turnaround-time, and quality requirements.</li>
-<li>Analyze operational data and prepare reports using Microsoft Excel and Power BI.</li>
-<li>Coordinate with cross-functional teams to address process issues and maintain productivity.</li>
-<li>Contribute to process improvement and reduction of manual effort.</li>
-</ul>
-</div>
-</article>
-</div>
-<p class="muted" style="margin-top:12px">*Experience duration should be updated as your employment dates progress.</p>
-</section>
-<section class="skills" id="projects">
-<div class="section-head"><span class="eyebrow">Selected work</span><h2>Things I have built</h2><p class="sub">Projects that demonstrate application development, technical exploration, problem-solving, and the ability to turn an idea into a working prototype.</p></div>
-<div class="project-grid">
-<article class="project"><div class="number">PROJECT 01</div><h3>Object Detection, Tracking &amp; Counting</h3><p>Developed a computer-vision application to detect, track, and count objects in images and video streams. Implemented multi-object tracking and visualized results for analysis.</p><div class="tags"><span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">TensorFlow</span><span class="tag">YOLO v3</span><span class="tag">NumPy</span></div></article>
-<article class="project"><div class="number">PROJECT 02 · IN PROGRESS</div><h3>Advanced Personal Portfolio · Cyber Cloud UI/UX</h3><p>Designed and developed a responsive portfolio to showcase my technical skills, projects, certifications, and experience. Added a cyber/cloud-inspired animated background with a canvas particle-constellation network, mouse parallax, and ambient neon effects. Enhanced the UI/UX with glassmorphism panels, animated gradient accents, scroll-reveal transitions, interactive 3D card tilt, magnetic CTA buttons, custom cursor feedback, scroll progress indicator, active navigation highlighting, and a back-to-top control. Integrated an interactive WhatsApp Click-to-Chat box, responsive mobile navigation, and embedded resume View/Download actions.</p><div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript ES6+</span><span class="tag">Canvas API</span><span class="tag">Particle Network Animation</span><span class="tag">Mouse Parallax</span><span class="tag">CSS Keyframes &amp; Transitions</span><span class="tag">Glassmorphism UI</span><span class="tag">3D Card Tilt</span><span class="tag">Magnetic Buttons</span><span class="tag">Custom Cursor</span><span class="tag">Intersection Observer API</span><span class="tag">Scroll Progress UI</span><span class="tag">Active Navigation</span><span class="tag">Responsive Design</span><span class="tag">Accessibility · Reduced Motion</span><span class="tag">WhatsApp Click-to-Chat API</span><span class="tag">URL Encoding</span><span class="tag">Embedded PDF Resume</span><span class="tag">Git &amp; GitHub</span><span class="tag">Web Deployment</span></div></article>
-</div>
-</section>
-<section id="education">
-<div class="section-head"><span class="eyebrow">Learning &amp; credentials</span><h2>Education and certifications</h2></div>
-<div class="education-grid">
-<div class="panel cert"><div class="cert-icon">🎓</div><div><h3>B.Sc. Computer Science</h3><p>Karan Arts and Science College · 2021–2024</p></div></div>
-<div class="panel cert"><div class="cert-icon">☁</div><div><h3>AWS Certified DevOps Engineer – Professional</h3><p>Amazon Web Services (AWS)</p></div></div>
-</div>
-</section>
-<section id="languages">
-<div class="section-head"><span class="eyebrow">Communication</span><h2>Languages</h2><p class="sub">I can communicate with people in three languages.</p></div>
-<div class="language-grid">
-<article class="language-card"><h3>Tamil</h3><p>Native language · Speak, read, and write fluently.</p></article>
-<article class="language-card"><h3>English</h3><p>Professional working proficiency · Communicate in workplace discussions and understand instructions.</p></article>
-<article class="language-card"><h3>Hindi</h3><p>Good communication skills · Speak and understand comfortably.</p></article>
-</div>
-</section>
-<section class="contact" id="contact">
-<span class="eyebrow">Let's connect</span><h2>Have an opportunity in mind?</h2>
-<p class="sub">I’m open to opportunities in Technical Support, Cloud Support, AWS, and DevOps. Feel free to reach out.</p>
-<div class="contact-links">
-<a class="btn primary" href="mailto:kathirkaman369@gmail.com">✉ Email: kathirkaman369@gmail.com</a>
-<a class="btn outline" href="tel:+919650515004">☎ Call me: 9650515004</a>
-<a class="btn outline" href="https://www.linkedin.com/in/kathir-kaman-148b682b6" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a>
-<a class="btn outline" href="https://github.com/Kathir9650" rel="noopener noreferrer" target="_blank">GitHub ↗</a>
-</div>
-<p class="muted" style="margin-top:20px">Chennai, Tamil Nadu, India</p>
-</section>
 </main>
-<footer>© <span id="year"></span> Kathir Kaman J · Designed with purpose.</footer>
-</div>
+<footer>
+  <div class="wrap">© <span id="year"></span> Kathir Kaman J · AWS Certified DevOps Engineer – Professional<br/>
+  <a href="https://cloudpixeltechnologies.dpdns.org/" target="_blank" rel="noopener noreferrer">cloudpixeltechnologies.dpdns.org</a> · <a href="https://github.com/Kathir9650" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/kathir-kaman-148b682b6" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+</footer>
+
 <section aria-label="WhatsApp chat window" class="chat-widget" id="chatWidget">
-<div class="chat-head"><span>Chat with Kathir</span><button aria-label="Close chat" id="closeChat" type="button">×</button></div>
-<div class="chat-body">
-<p class="chat-welcome">Hi! Welcome to my portfolio 👋 I’m happy to connect. Choose a message below or type your own, then tap Send on WhatsApp.</p>
-<form id="whatsappForm">
-<textarea aria-label="Your message" id="chatMessage" placeholder="Hi Kathir, I visited your portfolio and would like to connect with you about an opportunity." required=""></textarea>
-<button class="chat-send" type="submit">Send on WhatsApp ↗</button>
-</form>
-</div>
+  <div class="chat-head"><span>Chat with Kathir</span><button aria-label="Close chat" id="closeChat" type="button">×</button></div>
+  <div class="chat-body">
+    <p class="chat-welcome">Hi! Welcome to my portfolio 👋 I'm happy to connect. Choose a message below or type your own, then tap Send on WhatsApp.</p>
+    <form id="whatsappForm">
+      <textarea aria-label="Your message" id="chatMessage" required></textarea>
+      <button class="chat-send" type="submit">Send on WhatsApp ↗</button>
+    </form>
+  </div>
 </section>
-<button aria-controls="chatWidget" aria-expanded="false" class="whatsapp-float" id="openChat" type="button"><span class="whatsapp-icon">✆</span><span>Chat on WhatsApp</span></button>
+<button aria-controls="chatWidget" aria-expanded="false" class="whatsapp-float" id="openChat" type="button">✆ Chat on WhatsApp</button>
+
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
+const menuButton = document.getElementById('menuButton');
+const navlinks = document.getElementById('navlinks');
+menuButton.addEventListener('click', () => {
+  const open = navlinks.classList.toggle('open');
+  menuButton.setAttribute('aria-expanded', String(open));
+});
+navlinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+  navlinks.classList.remove('open');
+  menuButton.setAttribute('aria-expanded', 'false');
+}));
 
 // Resume PDF is embedded directly in this HTML, so both buttons work even if
 // the HTML is hosted alone and no separate PDF file is uploaded.
@@ -455,7 +409,6 @@ document.getElementById('downloadResumeButton').addEventListener('click', event 
   setTimeout(() => URL.revokeObjectURL(pdfUrl), 60000);
 });
 
-document.querySelectorAll('.navlinks a').forEach(link => link.addEventListener('click', () => document.querySelector('.navlinks').classList.remove('open')));
 const chatWidget = document.getElementById('chatWidget');
 const openChatButton = document.getElementById('openChat');
 function toggleChat(show) {
@@ -471,82 +424,22 @@ document.getElementById('whatsappForm').addEventListener('submit', event => {
   if (!message) return;
   window.open('https://wa.me/919650515004?text=' + encodeURIComponent(message), '_blank', 'noopener,noreferrer');
 });
-</script>
 
-<script>
-// Scroll-triggered entrance effects with graceful fallback.
+// Reveal-on-scroll with reduced-motion / no-IO fallback.
 (function () {
-  const targets = document.querySelectorAll('.section-head, .about-grid > *, .skill, .timeline-card, .project, .education-grid > *, .language-card, .contact-links .btn');
-  targets.forEach((el, index) => {
-    el.classList.add('reveal-on-scroll');
-    if (el.matches('.skill, .project, .language-card')) el.style.setProperty('--reveal-delay', (index % 4) * 75 + 'ms');
-  });
-  if (!('IntersectionObserver' in window)) {
-    targets.forEach(el => el.classList.add('is-visible'));
+  const targets = document.querySelectorAll('.reveal');
+  targets.forEach((el, i) => el.style.setProperty('--d', (i % 4) * 70 + 'ms'));
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     return;
   }
+  targets.forEach(el => el.classList.add('reveal-init'));
   const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
-        observer.unobserve(entry.target);
-      }
+      if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
     });
-  }, {threshold: 0.12, rootMargin: '0px 0px -35px 0px'});
+  }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
   targets.forEach(el => observer.observe(el));
 })();
 </script>
-
-
-<script>
-// Advanced interaction polish: scroll progress, active navigation, glow and gentle card tilt.
-(function(){
- const body=document.body, nav=document.querySelector('.nav');
- const progress=document.createElement('div');progress.id='scrollProgress';document.body.appendChild(progress);
- const glow=document.createElement('div');glow.id='pointerGlow';document.body.appendChild(glow);
- const topBtn=document.createElement('button');topBtn.id='backToTop';topBtn.type='button';topBtn.setAttribute('aria-label','Back to top');topBtn.innerHTML='↑';document.body.appendChild(topBtn);
- topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
- function onScroll(){const max=document.documentElement.scrollHeight-window.innerHeight;progress.style.width=(max>0?window.scrollY/max*100:0)+'%';nav.classList.toggle('scrolled',window.scrollY>24);topBtn.classList.toggle('visible',window.scrollY>450)}
- window.addEventListener('scroll',onScroll,{passive:true});onScroll();
- if(matchMedia('(pointer:fine)').matches){window.addEventListener('pointermove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'},{passive:true});
- document.querySelectorAll('.hero-card,.project,.skill,.panel').forEach(card=>{card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;card.style.transform=`perspective(900px) rotateX(${(0.5-y)*3}deg) rotateY(${(x-0.5)*3}deg) translateY(-3px)`});card.addEventListener('pointerleave',()=>card.style.transform='')})}
- const links=[...document.querySelectorAll('.navlinks a')],sections=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
- if('IntersectionObserver' in window){const io=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id))}}),{rootMargin:'-35% 0px -55% 0px'});sections.forEach(s=>io.observe(s))}
-})();
-</script>
-
-
-<!-- Beast animation engine: particle constellation, mouse parallax, cursor, ticker -->
-<script>
-(()=>{
- const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
- const coarse=window.matchMedia('(pointer: coarse)').matches;
- const canvas=document.createElement('canvas');canvas.id='beastCanvas';document.body.prepend(canvas);
- const ctx=canvas.getContext('2d',{alpha:true});let w=0,h=0,dpr=1,particles=[],raf=0;
- const pointer={x:-9999,y:-9999,tx:0,ty:0};
- function resize(){dpr=Math.min(window.devicePixelRatio||1,1.6);w=innerWidth;h=innerHeight;canvas.width=w*dpr;canvas.height=h*dpr;canvas.style.width=w+'px';canvas.style.height=h+'px';ctx.setTransform(dpr,0,0,dpr,0,0);const n=Math.min(105,Math.max(32,Math.floor(w*h/14500)));particles=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.34,vy:(Math.random()-.5)*.34,r:Math.random()*1.5+.45,p:Math.random()*Math.PI*2}))}
- function draw(){ctx.clearRect(0,0,w,h);pointer.tx+=(pointer.x-pointer.tx)*.035;pointer.ty+=(pointer.y-pointer.ty)*.035;
-  for(let i=0;i<particles.length;i++){const p=particles[i];p.x+=p.vx;p.y+=p.vy;p.p+=.012;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;
-   const px=p.x+(coarse?0:(pointer.tx-w/2)*.012),py=p.y+(coarse?0:(pointer.ty-h/2)*.012);
-   ctx.beginPath();ctx.arc(px,py,p.r+Math.sin(p.p)*.35,0,Math.PI*2);ctx.fillStyle='rgba(165,180,252,'+(.24+Math.sin(p.p)*.12)+')';ctx.fill();
-   for(let j=i+1;j<particles.length;j++){const q=particles[j],dx=p.x-q.x,dy=p.y-q.y,dist=Math.hypot(dx,dy);if(dist<105){ctx.beginPath();ctx.moveTo(px,py);ctx.lineTo(q.x,q.y);ctx.strokeStyle='rgba(34,211,238,'+((1-dist/105)*.12)+')';ctx.lineWidth=.55;ctx.stroke()}}
-  }
-  raf=requestAnimationFrame(draw)
- }
- resize();window.addEventListener('resize',resize,{passive:true});if(!reduce)draw();
- if(!coarse&&!reduce){
-  const cursor=document.createElement('div');cursor.id='beastCursor';document.body.append(cursor);
-  window.addEventListener('pointermove',e=>{pointer.x=e.clientX;pointer.y=e.clientY;cursor.style.left=e.clientX+'px';cursor.style.top=e.clientY+'px';cursor.style.opacity='1'},{passive:true});
-  document.querySelectorAll('a,button,[role=button]').forEach(el=>{el.addEventListener('pointerenter',()=>cursor.classList.add('active'));el.addEventListener('pointerleave',()=>cursor.classList.remove('active'))});
- }
- const hud=document.createElement('div');hud.id='beastHUD';hud.innerHTML='<i></i><span>INTERACTIVE SYSTEMS ONLINE</span><span style="color:#22d3ee">✦</span>';document.body.append(hud);
- const heroActions=document.querySelector('.hero .actions');if(heroActions&&!heroActions.nextElementSibling?.classList.contains('techTicker')){const ticker=document.createElement('div');ticker.className='techTicker';ticker.setAttribute('aria-label','Technology highlights');ticker.innerHTML='<div class="techTickerTrack">'+Array.from({length:2},()=>'<span>AWS CLOUD</span><span>DEVOPS</span><span>LINUX</span><span>DOCKER</span><span>KUBERNETES</span><span>PYTHON</span><span>TERRAFORM</span><span>CI/CD</span>').join('')+'</div>';heroActions.after(ticker)}
- // Magnetic movement on call-to-action buttons (tiny range, disable for touch/reduced motion)
- if(!coarse&&!reduce)document.querySelectorAll('.hero .btn,.contact-links .btn').forEach(btn=>{btn.addEventListener('pointermove',e=>{const r=btn.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2);btn.style.transform=`translate(${dx*.07}px,${dy*.10}px) translateY(-2px)`});btn.addEventListener('pointerleave',()=>btn.style.transform='')});
- // Subtle scroll parallax for the hero card, while preserving existing tilt interactions
- const hero=document.querySelector('.hero');if(hero&&!reduce){window.addEventListener('scroll',()=>{if(scrollY<innerHeight){hero.style.setProperty('--hero-scroll',Math.min(scrollY*.08,35)+'px');const card=hero.querySelector('.hero-card');if(card)card.style.setProperty('--scroll-depth',Math.min(scrollY*.025,10)+'px')}},{passive:true})}
-})();
-</script>
-
 </body>
 </html>
